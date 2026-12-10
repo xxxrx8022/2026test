@@ -1,0 +1,14 @@
+# Virtual environment created in the project root
+/Include/
+/Lib/
+/Scripts/
+/etc/
+/share/
+/pyvenv.cfg
+/.venv/
+
+# Python caches and local backups
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.bak
