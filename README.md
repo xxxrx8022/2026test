@@ -5,12 +5,11 @@
 ## Windows CMD에서 실행
 
 ```cmd
-cd /d C:\bbomi\01python\game1
-Scripts\activate.bat
-python -m streamlit run app.py
+cd /d C:\bbomi\test\2026test
+run.cmd
 ```
 
-Streamlit이 설치되어 있지 않은 환경에서는 활성화 후 `python -m pip install -r requirements.txt`를 실행합니다. 종료하려면 CMD에서 `Ctrl+C`를 누릅니다.
+다른 폴더에 Git 저장소를 받았다면 해당 폴더로 이동해 `run.cmd`를 실행합니다. 가상환경이 없으면 `python` 명령으로 `.venv`를 만들고, 필요한 Streamlit 버전을 설치한 뒤 `app.py`를 실행합니다. 종료하려면 CMD에서 `Ctrl+C`를 누릅니다.
 
 ## 플레이
 
